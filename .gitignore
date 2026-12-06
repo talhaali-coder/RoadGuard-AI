@@ -1,0 +1,55 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploaded images and generated results
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/results/*
+!backend/results/.gitkeep
+
+# Pretrained AI model weights
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.bin
+
+# Model caches
+.cache/
+huggingface/
+models/
+
+# Frontend dependencies and builds
+node_modules/
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Operating system and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
